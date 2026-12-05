@@ -43,9 +43,9 @@ INTRO.EXE stays local (`build/`). Mods replace files at runtime, never touching 
 - [x] **Original ↔ HD toggle in game with F10**, with a crossfade (same as "HD pack" in
       F12, saved in `hd_pack`). The game only uses F10 in debug mode: the host intercepts it and
       does not pass it on
-- [ ] **Widescreen without black bars**: sides filled with a blurred background or an illustration
+- [x] **Widescreen without black bars**: sides filled with a blurred background or an illustration
 - [ ] **Upscaled FLC cutscenes**
-- [ ] Game icon: `tucker.exe` (`assets/icon/dtr.rc` resource compiled with `rc` in `build.bat`) and
+- [x] Game icon: `tucker.exe` (`assets/icon/dtr.rc` resource compiled with `rc` in `build.bat`) and
       window (`SDL_SetWindowIcon` with `assets/icon/dtr-256.png`). The launcher already has it
 
 ## 2. Sound
@@ -57,7 +57,7 @@ INTRO.EXE stays local (`build/`). Mods replace files at runtime, never touching 
 
 ## 3. Modern quality of life
 
-- [ ] Show hotspots while holding Space
+- [x] Show hotspots while holding Space
 - [ ] Double-click an exit to change location instantly
 - [ ] Skip dialogue lines with a click; speed up Bud's walking
 - [x] Start on a saved game (`--charger N`): "Resume my game" and a Play button per save in the

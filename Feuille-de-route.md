@@ -45,10 +45,10 @@ jamais modifier les originaux.
 - [x] **Basculement original ↔ HD en jeu avec F10**, avec un fondu (même effet que « Pack HD »
       dans F12, enregistré dans `hd_pack`). Le jeu n'utilise F10 qu'en mode débogage : l'hôte
       l'intercepte et ne la transmet pas
-- [ ] **Écran large sans bandes noires** : bords remplis par le décor flouté ou une illustration
+- [x] **Écran large sans bandes noires** : bords remplis par le décor flouté ou une illustration
 - [ ] **Cinématiques FLC agrandies**
 - [ ] Police HD pour les textes et les sous-titres
-- [ ] Icône du jeu : `tucker.exe` (ressource `assets/icon/dtr.rc` compilée avec `rc` dans `build.bat`)
+- [x] Icône du jeu : `tucker.exe` (ressource `assets/icon/dtr.rc` compilée avec `rc` dans `build.bat`)
       et fenêtre (`SDL_SetWindowIcon` avec `assets/icon/dtr-256.png`). Le launcher l'a déjà
 
 ## 2. Son
@@ -60,7 +60,7 @@ jamais modifier les originaux.
 
 ## 3. Confort de jeu moderne
 
-- [ ] Afficher les zones cliquables en maintenant Espace
+- [x] Afficher les zones cliquables en maintenant Espace
 - [ ] Double-clic sur une sortie pour changer de lieu instantanément
 - [ ] Passer les dialogues au clic ; accélérer les déplacements de Bud
 - [x] Démarrer sur une sauvegarde (`--charger N`) : « Reprendre ma partie » et bouton Jouer par
