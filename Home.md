@@ -1,1 +1,33 @@
-Bienvenue sur le Wiki.
+# DoubleTroubleRecomp
+
+**Bud Tucker in Double Trouble** (Merit Studios, 1996), recompilé en C natif : plus de DOSBox, une image
+nette et fluide de 1080p à 4K, des filtres, un pack HD des décors et des mods.
+*Static recompilation to native C: no DOSBox, a sharp and smooth picture from 1080p to 4K, filters,
+an HD background pack and mods.*
+
+> Il faut posséder le jeu original : le dépôt ne contient aucun fichier du jeu.
+> *You must own the original game: the repository contains no game files.*
+
+## 🇫🇷 Français
+
+- **[Guide complet](Guide)** : outils à installer, launcher, compilation, jeu, filtres, pack HD,
+  mods, sauvegardes, dépannage.
+- [Réglages](Reglages) : `settings.ini`, menu F12, options de ligne de commande.
+- [Mods et pack HD](Mods) : format des mods et des décors HD.
+- [Feuille de route](Feuille-de-route)
+
+## 🇺🇸 English
+
+- **[Complete guide](Guide-EN)**: tools to install, launcher, build, playing, filters, HD pack,
+  mods, saved games, troubleshooting.
+- [Settings](Reglages) and [Mods](Mods) reference pages (in French).
+- [Roadmap](Roadmap)
+
+## En bref / In short
+
+1. Installer / install **Visual Studio Build Tools 2022** (C++), **Python 3.12** (PATH), **Rust**.
+2. `git clone https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp.git`
+3. `cd DoubleTroubleRecomp\launcher` → `cargo build --release` → `target\release\DoubleTroubleLauncher.exe`
+4. Choisir le jeu, **Générer et compiler**, **JOUER** / pick the game, **Generate and build**, **PLAY**.
+
+Code : [https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp](https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp)
