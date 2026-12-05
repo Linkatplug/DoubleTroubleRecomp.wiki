@@ -20,4 +20,9 @@
 - [Game analysis](Game-analysis)
 - [Roadmap](Roadmap)
 
+🇩🇪 🇪🇸 🇵🇱
+- [Anleitung](Anleitung)
+- [Guía](Guia)
+- [Poradnik](Poradnik)
+
 [Code source](https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp)
