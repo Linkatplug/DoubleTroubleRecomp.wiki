@@ -1,6 +1,6 @@
 # Analyse du jeu : TUCKER.EXE et ses fichiers
 
-🇫🇷 Français (pas encore traduit) · Vue d'ensemble : [documentation technique](Technique)
+🇫🇷 Français · 🇺🇸 [English](Game-analysis) · Vue d'ensemble : [documentation technique](Technique)
 
 > **D'où vient ce document.** C'est le carnet de rétro-ingénierie tenu pendant l'étude du jeu, avant et
 > pendant la recompilation : désassemblage de `TUCKER.EXE` (Ghidra, désassembleur maison), lecture des

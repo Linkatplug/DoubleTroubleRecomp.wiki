@@ -332,7 +332,7 @@ The **CRT** filter always shows the original image (it simulates a 1996 screen):
 | I want the original back | Untick **HD backgrounds** (or F12 in game); or rename the mod folder with a leading `_`. |
 
 For everything else: [complete guide, Troubleshooting](Guide-EN#13-troubleshooting) and [mod
-technical details](Mods) (in French).
+technical details](Modding).
 
 ---
 

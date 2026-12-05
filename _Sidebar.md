@@ -14,6 +14,10 @@
 🇺🇸
 - [Complete guide](Guide-EN)
 - [HD textures](HD-Textures)
+- [Settings](Settings)
+- [Mods and HD pack](Modding)
+- [Technical documentation](Technical)
+- [Game analysis](Game-analysis)
 - [Roadmap](Roadmap)
 
 [Code source](https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp)
