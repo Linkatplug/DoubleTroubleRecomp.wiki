@@ -1,3 +1,5 @@
+<p align="center"><img src="https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/raw/branch/main/docs/images/titre-guide.png" alt="DoubleTroubleRecomp"></p>
+
 # DoubleTroubleRecomp
 
 **Bud Tucker in Double Trouble** (Merit Studios, 1996), recompilé en C natif : plus de DOSBox, une image
@@ -29,5 +31,7 @@ an HD background pack and mods.*
 2. `git clone https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp.git`
 3. `cd DoubleTroubleRecomp\launcher` → `cargo build --release` → `target\release\DoubleTroubleLauncher.exe`
 4. Choisir le jeu, **Générer et compiler**, **JOUER** / pick the game, **Generate and build**, **PLAY**.
+
+<p align="center"><img src="https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/raw/branch/main/docs/images/launcher-fr-3-accueil.jpg" alt="Launcher" width="800"></p>
 
 Code : [https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp](https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp)
