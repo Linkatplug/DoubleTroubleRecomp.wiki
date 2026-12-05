@@ -1,4 +1,4 @@
-<p align="center"><img src="https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/raw/branch/main/docs/images/titre-guide.png" alt="DoubleTroubleRecomp"></p>
+<p align="center"><img src="https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/raw/branch/main/docs/images/logo-fr.png" alt="DoubleTroubleRecomp"></p>
 
 # DoubleTroubleRecomp
 
