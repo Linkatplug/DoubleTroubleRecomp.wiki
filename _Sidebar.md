@@ -7,6 +7,8 @@
 - [Textures HD](Textures-HD)
 - [Réglages](Reglages)
 - [Mods et pack HD](Mods)
+- [Documentation technique](Technique)
+- [Analyse du jeu](Analyse-du-jeu)
 - [Feuille de route](Feuille-de-route)
 
 🇺🇸

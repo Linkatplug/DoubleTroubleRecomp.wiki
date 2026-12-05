@@ -101,7 +101,7 @@ jamais modifier les originaux.
       l'ISO
 - [ ] Version web (Emscripten), jouable avec les fichiers du joueur
 - [x] Wiki utilisateur : [guide complet](Guide) illustré, en français et en anglais
-- [ ] Wiki technique tiré de `ANALYSE_TUCKER.md` (formats, langage des cinématiques, structures)
+- [x] Wiki technique tiré de `ANALYSE_TUCKER.md` : [documentation technique](Technique) et [analyse du jeu](Analyse-du-jeu) (formats, langage des cinématiques, structures)
 - [ ] README avec une galerie avant/après (curseur glissant, GIF ou vidéo)
 
 ## 7. Linux, Steam Deck et sobriété
