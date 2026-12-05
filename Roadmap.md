@@ -111,13 +111,16 @@ It is a game from 1996: it must not bring any machine to its knees, whether Wind
 | Launcher, now | 0% idle, a few % while animating | 137 MB | 0% idle |
 | Game (sharp or CRT filter) | ~20% | ~165 MB | 1% |
 | Game (xBR filter) | ~20% | ~165 MB | 4.6% |
+| Game now, still screen (sharp, CRT; HD pack) | 1 to 3% | 166 to 170 MB | 0.3% |
+| Game now (xBR filter, HD pack) | ~2% | 170 MB | 1.5% |
+| Intro now | ~1% (55% before) | 168 MB | — |
 
 - [x] Launcher: the banner slideshow freezes when the window is in the background, while the game
       runs, and after one minute without input (no more redraws)
-- [ ] Game: wait by sleeping instead of spinning (vsync, next tick, the original game's wait
+- [x] Game: wait by sleeping instead of spinning (vsync, next tick, the original game's wait
       loops), target < 5% of one core on a still screen
-- [ ] Game: no rendering when nothing changes (still screen, minimized or hidden window)
-- [ ] RAM: target < 256 MB for the game, even with an HD pack (load HD backgrounds on demand, free
+- [x] Game: no rendering when nothing changes (still screen, minimized or hidden window)
+- [x] RAM: target < 256 MB for the game, even with an HD pack (load HD backgrounds on demand, free
       those of rooms left behind)
 - [ ] Linux: build with a Makefile or CMake instead of `build.bat` (SDL2 and OpenGL 3.3 are already
       portable; only `menu.c` and `mods.c` contain Windows-specific code)
@@ -126,6 +129,38 @@ It is a game from 1996: it must not bring any machine to its knees, whether Wind
 - [ ] Steam Deck: 1280×800 fullscreen (16:10, like the HD backgrounds), gamepad (see section 3),
       on-screen keyboard to name saves, light default filter for battery life
 - [ ] Packages: AppImage or Flatpak (without the game files), added as a "non-Steam game"
+
+## 8. Distribution: RecompLauncher
+
+[RecompLauncher](https://github.com/elripalda/RecompLauncher) installs, updates and starts recomps
+from their developers' GitHub releases, with the player's own copy; everything is described in a
+`recomplauncher.json` shipped in the release ([developer guide](https://github.com/elripalda/RecompLauncher/blob/main/docs/DEVELOPERS.md)).
+The player would drop their ISO or CD folder, a one-time prepare step would translate and compile,
+then Play; on top of that: cloud saves and backups before every update, Big Picture mode with a
+controller, one-click updates. Our own launcher stays for those who don't use it.
+
+- [ ] Check that a DOS recomp is accepted in their catalog (Discord or a "Request a Recomp" issue):
+      it mostly lists console games
+- [ ] **Self-contained build** (prerequisite for everything else): ship the translator and a compiler
+      (translator in Rust, llvm-mingw or similar) so the prepare step runs without MSVC, Python or
+      capstone on the player's PC; our launcher benefits too
+- [ ] Nothing from the game in releases (already the case): the translated code is generated on the
+      player's PC
+- [ ] Write everything to `{data}`: read `RECOMPLAUNCHER_DATA` and keep `settings.ini`, saves, build
+      and mods there; nothing in `%APPDATA%` or `~/.config` when it is set
+- [ ] Read the ISO without mounting it (ISO 9660 reader in the prepare step): their Flatpak cannot
+      mount anything
+- [ ] Releases without an installer, built by GitHub Actions on the GitHub mirror:
+      `DoubleTroubleRecomp-vX.Y.Z-Windows-x64.zip`, `…-Linux-x64.tar.xz` and `.AppImage` (the same
+      folder, which must run unpacked), with `recomplauncher.json` at the top
+- [ ] `recomplauncher.json`: `game` input (ISO or folder, `TUCKER.EXE` check, `dumps` hashes of known
+      versions for the "verified copy" badge), `prepare` (translate and compile), `start`,
+      `saves: ["{data}/saves"]`, game settings (`config` / `settings`)
+- [ ] `RECOMPLAUNCHER_MODE=bigpicture`: fullscreen and controller menus; `RECOMPLAUNCHER_PAD`: Xbox or
+      PlayStation glyphs (same work as the Steam Deck)
+- [ ] Never self-update when `RECOMPLAUNCHER=1`
+
+Order: engine stable in French → Linux → self-contained build → automatic releases → `recomplauncher.json`.
 
 ---
 
