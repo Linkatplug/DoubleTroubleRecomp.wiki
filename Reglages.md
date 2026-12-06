@@ -54,6 +54,7 @@ disabled=
 autosave=1
 skip_speech=0
 walk_speed=normal
+subtitles=auto
 
 [debug]
 crash_report=1
@@ -115,6 +116,7 @@ Les mods sont lus au démarrage : un changement de `[mods]` prend effet au lance
 | `autosave` | `0` / `1` | `1` | Sauvegarde automatique à chaque changement de lieu, juste avant de quitter la pièce (menu F12, onglet Jeu : « Sauvegarde automatique ») |
 | `skip_speech` | `0` / `1` | `0` | Un clic gauche pendant une réplique la passe : la voix est coupée et la bulle disparaît. Ce clic n'est pas transmis au jeu, et ne lance donc pas d'action. Dans le jeu d'origine, un clic pendant une réplique ne fait rien (menu F12, onglet Jeu : « Passer les dialogues au clic ») |
 | `walk_speed` | `normal`, `fast`, `faster` | `normal` | Vitesse de marche de Bud : normale, × 1,5 ou × 2. Elle ne s'applique qu'aux déplacements demandés par le joueur, pas aux scènes. Pendant la marche, toute la logique du jeu avance plus vite ; la musique et les voix ne changent pas (menu F12, onglet Jeu : « Vitesse de marche de Bud ») |
+| `subtitles` | `auto`, `on`, `off` | `auto` | Texte des répliques, dans les versions anglaise, espagnole, polonaise et allemande seulement : la version française l'affiche toujours et ignore cette clé. Dans ces versions, le jeu d'origine démarre texte caché et la touche F2 l'affiche. `auto` l'affiche quand le jeu n'a pas de voix (version espagnole) ou quand le volume des voix est nul, `on` l'affiche toujours, `off` garde le comportement d'origine. F2 marche toujours en cours de partie, et une bulle en bas à droite annonce le nouvel état (menu F12, onglet Jeu : « Sous-titres (F2) ») |
 
 La sauvegarde automatique va dans `SAVEGM.99`, dans le dossier des sauvegardes, et dans `parties\auto.sav` avec une miniature (voir « Parties sauvegardées » ci-dessous). Elle est au format du jeu et passe par un fichier temporaire, pour qu'un plantage ne la laisse pas à moitié écrite. Elle n'est pas comptée dans `NOFILES.DTA` : le panneau Charger du jeu ne la montre pas, et elle ne remplace aucune partie du joueur. Pour la recharger :
 
@@ -128,7 +130,7 @@ Le jeu d'origine garde ses parties dans `SAVEGM.01` à `SAVEGM.NN`, par son pann
 - **Sauvegarder la partie** (onglet Jeu) écrit une nouvelle partie à chaque appui ; rien n'est écrasé. Ce n'est pas possible pendant une scène ou une réplique, ni avant le début de la partie ;
 - **Parties sauvegardées** ouvre la liste : la sauvegarde automatique d'abord, puis les plus récentes. Chaque case montre l'image du jeu au moment de la sauvegarde, la date et le lieu. **Charger** reprend la partie choisie (Entrée fait de même) : le jeu quitte le lieu courant comme par une sortie. **Supprimer** (ou Retour arrière) demande une confirmation, puis efface le fichier. La sauvegarde automatique ne se supprime pas d'ici.
 
-Les fichiers sont dans le dossier `parties` à côté de `settings.ini` (sous Windows : `%APPDATA%\DoubleTroubleRecomp\parties`) :
+Les fichiers sont dans le dossier `parties` à côté de `settings.ini` (sous Windows : `%APPDATA%\DoubleTroubleRecomp\parties`). Ce dossier est celui de la version française ; les autres versions ont chacune le leur, `parties\en`, `parties\es`, `parties\pl` et `parties\de`, car une partie ne se charge que dans sa version :
 
 | Fichier | Contenu |
 |---|---|
@@ -145,6 +147,7 @@ Format d'un `.sav` (66 832 octets, entiers petit-boutistes) :
 | 16 | Date (secondes depuis 1970, sur 64 bits) |
 | 24 | Taille de la partie : 2000 |
 | 28, 32 | Taille de l'image : 320, 200 |
+| 36 | Version du jeu sur 4 octets : `fr`, `en`, `es`, `pl` ou `de`, complétée par des zéros (vide : `fr`). Une partie d'une autre version n'est ni listée ni chargée |
 | 64 | La partie : les 2000 octets d'un `SAVEGM.NN` |
 | 2064 | Palette de l'image : 256 couleurs RVB sur 8 bits |
 | 2832 | Image du jeu : 320 × 200 pixels, un octet par pixel |
@@ -223,13 +226,17 @@ Autres options du jeu, inchangées :
 
 ## Compilation
 
-`build.bat` accepte le dossier qui contient `TUCKER.EXE` et `INTRO.EXE` :
+`build_zig.bat` (zig fourni, sans MSVC ni Python), `build.bat` (MSVC et Python) et, sous Linux,
+`sh build_zig.sh` acceptent les mêmes arguments : le dossier qui contient `TUCKER.EXE` et `INTRO.EXE`.
 
 ```
-build.bat                  dossier pris dans TUCKER_CD, sinon ..\extracted\iso\TUCKER
-build.bat D:\TUCKER        dossier donné en paramètre
-build.bat nogen            compile le C déjà généré dans build\gen_tucker et build\gen_intro
+build_zig.bat                  dossier pris dans TUCKER_CD, sinon ..\extracted\iso\TUCKER
+build_zig.bat D:\TUCKER        dossier donné en paramètre
+build_zig.bat nogen [VER]      compile le C déjà généré (build\gen_tucker et build\gen_intro, ou build_VER\)
 ```
+
+`DTR_ZIG` et `DTR_RECOMP` remplacent le compilateur et le traducteur trouvés dans le projet. Détails :
+[guide, section 14](Guide#14-compiler-depuis-les-sources).
 
 ---
 

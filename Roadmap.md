@@ -13,9 +13,10 @@ INTRO.EXE stays local (`build/`). Mods replace files at runtime, never touching 
 
 ---
 
-## Current status (2026-12-05)
+## Current status (2026-12-06)
 
-- [x] x86 → C translator (`tools/recomp.py`): 960 functions for TUCKER.EXE, 540 for INTRO.EXE
+- [x] x86 → C translator (`tools/recomp.py`, then `dtr-recomp` in Rust, same C): 960 functions for
+      TUCKER.EXE, 540 for INTRO.EXE
 - [x] Runtime: CPU, FPU, DOS/DOS4GW, VGA, PIT, SDL2 and headless hosts
 - [x] The intro (Merit, title, lab) runs fully
 - [x] The game runs: Bud's bedroom, interface, verbs, walking
@@ -23,9 +24,18 @@ INTRO.EXE stays local (`build/`). Mods replace files at runtime, never touching 
 - [x] OpenGL rendering: sharp, smooth, xBR and CRT filters, 4:3 aspect, full screen, vsync
 - [x] In-game settings menu (F12) and `settings.ini` shared with the launcher
 - [x] Mods (`mods/`) and HD background pack (Upscayl or any tool)
-- [x] Launcher (Rust): game, requirements, build, settings, filter preview, saved games, mods
-- [x] Complete guide in French and English, wiki
+- [x] Launcher (Rust, in 5 languages): game, requirements, build, settings, filter preview, saved games, mods,
+      updates from main, bug reports sent as GitHub issues
+- [x] Five game versions (FR, EN US, DE, ES, PL) recognised and built, F12 menu in the game's language
+- [x] Complete guide in 5 languages, wiki
+- [x] First Release (v0.1.0) with the launcher already built, made by GitHub Actions
 - [x] HD sprites: characters, objects, cursor (`tools/hd_export.py --planches --sprites`)
+- [x] Build with nothing to install: translator in Rust and zig compiler shipped; the launcher uses them
+      (`v0.2.0`)
+- [x] Linux PC, Steam Deck and 64-bit ARM Linux: AppImage with the launcher, OpenGL ES 3.0, controller
+      *(in testing)*
+- [x] Visible version: launcher (title bar), game (window title), built game (launcher)
+- [x] Messages outside the launcher (`DoubleTroubleRecomp.bat`, AppImage) in 5 languages, `--langue`
 - [ ] Cutscenes: streamed intro audio, sequences *(in progress)*
 - [ ] Full playthrough from start to end, without crashes
 
@@ -40,6 +50,8 @@ INTRO.EXE stays local (`build/`). Mods replace files at runtime, never touching 
       originals, created from the launcher
 - [x] **HD sprites**: characters and objects (`.SPR`, `BUD_*`, `SCROBJ*`, `PANOBJS*`), colors
       following the game palette, separate switch in F12
+- [ ] HD sprites, remaining flaws (still "experimental"): boxes around some animations, a line
+      across Bud, staircase edges, inventory icons never in HD
 - [x] **Original ↔ HD toggle in game with F10**, with a crossfade (same as "HD pack" in
       F12, saved in `hd_pack`). The game only uses F10 in debug mode: the host intercepts it and
       does not pass it on
@@ -62,21 +74,26 @@ INTRO.EXE stays local (`build/`). Mods replace files at runtime, never touching 
 - [x] Start on a saved game (`--charger N`): "Resume my game" and a Play button per save in the
       launcher; the engine loads the game through the game's own routine
 - [x] Autosave; unlimited save slots with thumbnails
-- [ ] Gamepad: joystick cursor, verb wheel
-- [ ] Always-on subtitles
+- [x] Gamepad: joystick cursor, verb wheel, inventory, F12 menu, button help card (Xbox, PlayStation,
+      Nintendo names)
+- [x] Always-on subtitles: `subtitles=on` setting (F12 menu, Game tab), F2 while playing
 
 ## 4. Languages and accessibility
 
-- [ ] Language choice at startup (French, English, depending on the version owned)
+- [x] Language choice at startup: the launcher recognises the version owned and builds the right one;
+      F12 menu and bubbles in that version's language
 - [ ] "Complete French translation" mod: the French CD release is only partly translated (verbs,
       objects and **voices** in French, but ~80% of the dialogue text in English); the mod completes
       `PT1TEXT.C` to `PT3TEXT.C` (`files/` folder) so the bubbles match the voices
-- [ ] Other versions (English, German, Spanish, Polish) in **this project**, not a fork.
+- [x] Other versions (English, German, Spanish, Polish) in **this project**, not a fork.
       Findings (2026-12-05): each language has its own `TUCKER.EXE` (283 to 285 KB, shifted code);
       text lives in `.ENC` files (a plain XOR 0x80 of the `.C` files, same format); the Spanish
       release has no voices (text only). The recompiler is generic, but `runtime/` hard-codes the
       French version's addresses (~20 replaced functions, dozens of variables): it needs a per-version
-      address table, found by byte signatures, and version detection at install time (`TUCKER.EXE` hash)
+      address table, found by byte signatures, and version detection at install time (`TUCKER.EXE` hash).
+      Done (2026-12-06): per-version addresses (`tools/port_addr.py`), one build per version
+      (`build_xx`), subtitles for the Spanish release, saves and mods tied to their version;
+      see `docs/VERSIONS.md` (left: a full playthrough in each language)
 - [ ] Community translations (other languages, same approach as the French mod)
 - [ ] Larger fonts, high-contrast mode
 
@@ -92,10 +109,16 @@ INTRO.EXE stays local (`build/`). Mods replace files at runtime, never touching 
 ## 6. Preservation and distribution
 
 - [x] Legal setup: the launcher asks for the CD, folder or ISO, then generates and compiles
-- [ ] Game file hash check (known version)
+- [x] Game file hash check: the launcher recognises the version (MD5 of `TUCKER.EXE` and `INTRO.EXE`)
 - [x] Strict `.gitignore`: `build/`, `frames*/`, `saves/`, `third_party/dl/`, anything from the ISO
 - [ ] Web version (Emscripten), playable with the player's own files
-- [x] User wiki: illustrated [complete guide](Guide-EN), in French and English
+- [x] User wiki: illustrated [complete guide](Guide-EN), in French, English, German, Spanish and Polish
+- [x] Updates in the launcher (Git clone): launcher and game engine separately, one-click rebuild
+- [x] Bug reporting: GitHub issue form prefilled from the launcher (posted by the player, nothing sent automatically)
+- [x] GitHub Release with the launcher built (`.github/workflows/release.yml`, on each `vX.Y.Z` tag)
+- [x] Releases for Windows, x86_64 Linux and 64-bit ARM Linux, with the compiler, the translator and SDL2
+- [ ] Updates from the Releases for players without Git (today: the launcher shows its version and a link
+      to the releases page)
 - [x] Technical wiki based on `ANALYSE_TUCKER.md`: [technical documentation](Technical) and [game analysis](Game-analysis) (formats, cutscene language, structures)
 - [ ] README with a before/after gallery (slider, GIF or video)
 
@@ -122,13 +145,15 @@ It is a game from 1996: it must not bring any machine to its knees, whether Wind
 - [x] Game: no rendering when nothing changes (still screen, minimized or hidden window)
 - [x] RAM: target < 256 MB for the game, even with an HD pack (load HD backgrounds on demand, free
       those of rooms left behind)
-- [ ] Linux: build with a Makefile or CMake instead of `build.bat` (SDL2 and OpenGL 3.3 are already
-      portable; only `menu.c` and `mods.c` contain Windows-specific code)
-- [ ] Launcher on Linux: native file dialogs, ISO mounting (`udisksctl`), opening folders
-      (`xdg-open`), settings in `~/.config`
-- [ ] Steam Deck: 1280×800 fullscreen (16:10, like the HD backgrounds), gamepad (see section 3),
-      on-screen keyboard to name saves, light default filter for battery life
-- [ ] Packages: AppImage or Flatpak (without the game files), added as a "non-Steam game"
+- [x] Linux: `Makefile` (gcc) and `build_zig.sh` (zig, no `make` or development packages)
+- [x] Launcher on Linux: file dialogs (zenity, kdialog), ISO mounting (`udisksctl`), opening folders
+      (`xdg-open`), settings in `~/.config`; the AppImage opens it, linked against glibc 2.28 *(in
+      testing; no music on Linux yet)*
+- [x] Steam Deck: 1280×800 fullscreen and "smooth" filter by default, gamepad (see section 3); Steam's
+      keyboard (Steam + X) to name saves, no in-game keyboard. Still to try on a real Deck
+- [x] Packages: x86_64 and aarch64 AppImages (without the game files), added as a "non-Steam game"
+- [x] 64-bit ARM Linux (Raspberry Pi, ClockworkPi): OpenGL ES 3.0 fallback, tried on a Raspberry Pi
+      Compute Module 5
 
 ## 8. Distribution: RecompLauncher
 
@@ -141,18 +166,18 @@ controller, one-click updates. Our own launcher stays for those who don't use it
 
 - [ ] Check that a DOS recomp is accepted in their catalog (Discord or a "Request a Recomp" issue):
       it mostly lists console games
-- [ ] **Self-contained build** (prerequisite for everything else): ship the translator and a compiler
-      (translator in Rust, llvm-mingw or similar) so the prepare step runs without MSVC, Python or
-      capstone on the player's PC; our launcher benefits too
-- [ ] Nothing from the game in releases (already the case): the translated code is generated on the
+- [x] **Self-contained build** (prerequisite for everything else): translator in Rust (`dtr-recomp`) and
+      zig shipped, the prepare step runs without MSVC, Python or capstone on the player's machine; our
+      launcher uses them
+- [x] Nothing from the game in releases: the translated code is generated on the
       player's PC
 - [ ] Write everything to `{data}`: read `RECOMPLAUNCHER_DATA` and keep `settings.ini`, saves, build
       and mods there; nothing in `%APPDATA%` or `~/.config` when it is set
 - [ ] Read the ISO without mounting it (ISO 9660 reader in the prepare step): their Flatpak cannot
       mount anything
-- [ ] Releases without an installer, built by GitHub Actions on the GitHub mirror:
-      `DoubleTroubleRecomp-vX.Y.Z-Windows-x64.zip`, `…-Linux-x64.tar.xz` and `.AppImage` (the same
-      folder, which must run unpacked), with `recomplauncher.json` at the top
+- [ ] Releases without an installer, built by GitHub Actions on the GitHub mirror (done:
+      `DoubleTroubleRecomp-vX.Y.Z.zip` for Windows, `…-Linux-x64.tar.xz`, `…-Linux-arm64.tar.xz` and the
+      `x86_64` and `aarch64` AppImages, which run unpacked); `recomplauncher.json` at the top still to do
 - [ ] `recomplauncher.json`: `game` input (ISO or folder, `TUCKER.EXE` check, `dumps` hashes of known
       versions for the "verified copy" badge), `prepare` (translate and compile), `start`,
       `saves: ["{data}/saves"]`, game settings (`config` / `settings`)
@@ -167,9 +192,9 @@ Order: engine stable in French → Linux → self-contained build → automatic 
 ## Top 5 for the first public release
 
 1. ~~Original ↔ HD toggle in game with F10~~ (done)
-2. Hotspot display
+2. ~~Hotspot display~~ (done)
 3. High-quality music
-4. Install from the user's CD, no game files in the repository
+4. ~~Install from the user's CD, no game files in the repository~~ (done)
 5. README with a before/after gallery
 
 ---

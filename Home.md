@@ -3,17 +3,18 @@
 # DoubleTroubleRecomp
 
 **Bud Tucker in Double Trouble** (Merit Studios, 1996), recompilé en C natif : plus de DOSBox, une image
-nette et fluide de 1080p à 4K, des filtres, un pack HD des décors et des mods.
+nette et fluide de 1080p à 4K, des filtres, un pack HD des décors et des mods. Windows, Linux, Steam Deck
+et Raspberry Pi.
 *Static recompilation to native C: no DOSBox, a sharp and smooth picture from 1080p to 4K, filters,
-an HD background pack and mods.*
+an HD background pack and mods. Windows, Linux, Steam Deck and Raspberry Pi.*
 
 > Il faut posséder le jeu original : le dépôt ne contient aucun fichier du jeu.
 > *You must own the original game: the repository contains no game files.*
 
 ## 🇫🇷 Français
 
-- **[Guide complet](Guide)** : outils à installer, launcher, compilation, jeu, filtres, pack HD,
-  mods, sauvegardes, dépannage.
+- **[Guide complet](Guide)** : télécharger, launcher Windows, Linux, Steam Deck, Raspberry Pi, manette,
+  filtres, pack HD, mods, sauvegardes, dépannage.
 - [Réglages](Reglages) : `settings.ini`, menu F12, options de ligne de commande.
 - **[Textures HD](Textures-HD)** : installer Upscayl, exporter les décors, les agrandir, les retoucher.
 - [Mods et pack HD](Mods) : format des mods et des décors HD.
@@ -22,8 +23,8 @@ an HD background pack and mods.*
 
 ## 🇺🇸 English
 
-- **[Complete guide](Guide-EN)**: tools to install, launcher, build, playing, filters, HD pack,
-  mods, saved games, troubleshooting.
+- **[Complete guide](Guide-EN)**: download, Windows launcher, Linux, Steam Deck, Raspberry Pi, gamepad,
+  filters, HD pack, mods, saved games, troubleshooting.
 - **[HD textures](HD-Textures)**: install Upscayl, export the backgrounds, upscale them, retouch them.
 - [Settings](Settings): `settings.ini`, F12 menu, command-line options.
 - [Mods and HD pack](Modding): mod format and HD backgrounds.
@@ -38,10 +39,15 @@ an HD background pack and mods.*
 
 ## En bref / In short
 
-1. Installer / install **Visual Studio Build Tools 2022** (C++), **Python 3.12** (PATH), **Rust**.
-2. `git clone https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp.git`
-3. `cd DoubleTroubleRecomp\launcher` → `cargo build --release` → `target\release\DoubleTroubleLauncher.exe`
-4. Choisir le jeu, **Générer et compiler**, **JOUER** / pick the game, **Generate and build**, **PLAY**.
+**Rien à installer / nothing to install** : [versions publiées / releases](https://github.com/Linkatplug/DoubleTroubleRecomp/releases),
+version de test `v0.2.0-test` (Windows, Linux, Steam Deck, Raspberry Pi).
+
+1. **Windows** : décompresser / extract `DoubleTroubleRecomp-<version>.zip`, ouvrir / open `DoubleTroubleLauncher.exe`.
+   **Linux, Steam Deck, Pi** : rendre exécutable / make executable `…-x86_64.AppImage` (ou / or `…-aarch64.AppImage`), l'ouvrir / open it.
+2. Choisir le dossier `TUCKER` du jeu / pick the game's `TUCKER` folder.
+3. **Générer et compiler** / **Generate and build** (≈ 1 min, une fois / once), puis / then **JOUER** / **PLAY**.
+
+La version stable / the stable version `v0.1.0` (Windows) demande encore / still needs Build Tools 2022, Python 3.12 et / and capstone.
 
 <p align="center"><img src="https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/raw/branch/main/docs/images/launcher-fr-3-accueil.jpg" alt="Launcher" width="800"></p>
 
