@@ -117,7 +117,7 @@ complémentaires**, puis **Exécuter quand même**.
 Le même launcher existe **sous Linux** : l'AppImage l'ouvre ([section 6](#6-linux-pc)). Tout ce qui suit
 vaut pour les deux systèmes ; les différences sont dites en passant.
 
-La **version du launcher** s'affiche dans sa barre de titre (`launcher v0.3.0`), et celle du jeu compilé à
+La **version du launcher** s'affiche dans sa barre de titre (`launcher v0.3.1`), et celle du jeu compilé à
 côté de « Jeu compilé ». Le jeu affiche aussi la sienne dans le titre de sa fenêtre.
 
 Le launcher parle 5 langues : français, anglais, allemand, espagnol et polonais. La langue se
@@ -280,8 +280,9 @@ changez pas ces réglages (F12). Il se joue entièrement à la manette ([section
 le pavé tactile droit reste une souris. Pour **nommer une sauvegarde**, **Steam + X** ouvre le clavier de
 Steam : le jeu n'a pas de clavier à l'écran.
 
-> 🧪 Le Steam Deck est pris en charge, mais **pas encore essayé sur un vrai Deck** : les réglages et la
-> manette ont été vérifiés sur PC. Vos retours sont les bienvenus ([section 16](#16-dépannage)).
+> ✅ **Essayé sur un vrai Steam Deck** : compilation en une minute environ, launcher, manette, écran tactile,
+> plein écran et filtres. Le pack HD n'y a pas encore été essayé. Au doigt, un toucher compte comme un clic :
+> glisser le doigt sur l'écran fait marcher Bud. Vos retours sont les bienvenus ([section 16](#16-dépannage)).
 
 ## 8. Linux ARM : Raspberry Pi, ClockworkPi
 

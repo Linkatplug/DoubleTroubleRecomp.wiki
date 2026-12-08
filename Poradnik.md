@@ -116,7 +116,7 @@ pokazać „System Windows ochronił ten komputer”: plik nie jest podpisany. K
 Ten sam launcher istnieje **w Linuksie**: otwiera go AppImage ([sekcja 6](#6-linux-pc)). Wszystko poniżej dotyczy
 obu systemów; różnice są podane po drodze.
 
-**Wersja launchera** widnieje na jego pasku tytułu (`launcher v0.3.0`), a wersja skompilowanej gry obok „Gra
+**Wersja launchera** widnieje na jego pasku tytułu (`launcher v0.3.1`), a wersja skompilowanej gry obok „Gra
 skompilowana”. Gra pokazuje swoją w tytule swojego okna.
 
 Launcher mówi w 5 językach: francuskim, angielskim, niemieckim, hiszpańskim i polskim. Język wybiera się w
@@ -275,8 +275,10 @@ Na Decku gra startuje **na pełnym ekranie (1280 × 800) z filtrem „Wygładzon
 ustawień (F12). Można w nią grać w całości kontrolerem ([sekcja 9](#9-w-grze-klawiatura-i-kontroler)); prawy gładzik zostaje myszą. Aby
 **nazwać zapis**, **Steam + X** otwiera klawiaturę Steam: gra nie ma klawiatury ekranowej.
 
-> 🧪 Steam Deck jest obsługiwany, ale **jeszcze nie sprawdzony na prawdziwym Decku**: ustawienia i kontroler
-> sprawdzono na PC. Twoje uwagi są mile widziane ([sekcja 16](#16-rozwiązywanie-problemów)).
+> ✅ **Sprawdzony na prawdziwym Steam Decku**: kompilacja w około minutę, launcher, kontroler, ekran dotykowy,
+> pełny ekran i filtry. Pakiet HD nie był tam jeszcze sprawdzany. Palcem dotknięcie liczy się jako kliknięcie:
+> przesunięcie palca po ekranie sprawia, że Bud idzie. Twoje uwagi są mile widziane
+> ([sekcja 16](#16-rozwiązywanie-problemów)).
 
 ## 8. Linux ARM: Raspberry Pi, ClockworkPi
 

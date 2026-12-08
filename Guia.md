@@ -115,7 +115,7 @@ mostrar «Windows protegió su PC»: el archivo no está firmado. Haz clic en **
 El mismo launcher existe **en Linux**: la AppImage lo abre ([sección 6](#6-linux-pc)). Todo lo que sigue vale para
 los dos sistemas; las diferencias se indican por el camino.
 
-La **versión del launcher** aparece en su barra de título (`launcher v0.3.0`), y la del juego compilado junto a
+La **versión del launcher** aparece en su barra de título (`launcher v0.3.1`), y la del juego compilado junto a
 «Juego compilado». El juego también muestra la suya en el título de su ventana.
 
 El launcher habla 5 idiomas: francés, inglés, alemán, español y polaco. El idioma se elige arriba a la derecha,
@@ -277,8 +277,10 @@ cambies esos ajustes (F12). Se juega por completo con el mando ([sección 9](#9-
 siendo un ratón. Para **poner nombre a una partida**, **Steam + X** abre el teclado de Steam: el juego no tiene
 teclado en pantalla.
 
-> 🧪 La Steam Deck está soportada, pero **todavía no se ha probado en una Deck real**: los ajustes y el mando se
-> comprobaron en un PC. Tus comentarios son bienvenidos ([sección 16](#16-solución-de-problemas)).
+> ✅ **Probado en una Steam Deck real**: compilación en un minuto aproximadamente, launcher, mando, pantalla
+> táctil, pantalla completa y filtros. El pack HD aún no se ha probado allí. Con el dedo, un toque cuenta como un
+> clic: deslizar el dedo por la pantalla hace caminar a Bud. Tus comentarios son bienvenidos
+> ([sección 16](#16-solución-de-problemas)).
 
 ## 8. Linux ARM: Raspberry Pi, ClockworkPi
 

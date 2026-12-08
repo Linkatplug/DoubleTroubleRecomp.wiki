@@ -118,7 +118,7 @@ zeigt vielleicht „Der Computer wurde durch Windows geschützt“: Die Datei is
 Derselbe Launcher existiert **unter Linux**: Das AppImage öffnet ihn ([Abschnitt 6](#6-linux-pc)). Alles Folgende
 gilt für beide Systeme; Unterschiede werden unterwegs genannt.
 
-Die **Version des Launchers** steht in seiner Titelleiste (`launcher v0.3.0`), die des kompilierten Spiels
+Die **Version des Launchers** steht in seiner Titelleiste (`launcher v0.3.1`), die des kompilierten Spiels
 neben „Spiel kompiliert“. Das Spiel zeigt seine eigene im Titel seines Fensters.
 
 Der Launcher spricht 5 Sprachen: Französisch, Englisch, Deutsch, Spanisch und Polnisch. Die Sprache wählen Sie
@@ -286,8 +286,10 @@ Einstellungen nicht ändern (F12). Es ist komplett mit dem Controller spielbar (
 rechte Trackpad bleibt eine Maus. Um **einen Spielstand zu benennen**, öffnet **Steam + X** die Tastatur von
 Steam: Das Spiel hat keine Bildschirmtastatur.
 
-> 🧪 Das Steam Deck wird unterstützt, ist aber **noch nicht auf einem echten Deck getestet**: Einstellungen und
-> Controller wurden auf einem PC geprüft. Rückmeldungen sind willkommen ([Abschnitt 16](#16-fehlerbehebung)).
+> ✅ **Auf einem echten Steam Deck getestet**: Kompilieren in etwa einer Minute, Launcher, Controller,
+> Touchscreen, Vollbild und Filter. Das HD-Paket wurde dort noch nicht getestet. Mit dem Finger zählt eine
+> Berührung als Klick: Wer über den Bildschirm wischt, lässt Bud laufen. Rückmeldungen sind willkommen
+> ([Abschnitt 16](#16-fehlerbehebung)).
 
 ## 8. ARM-Linux: Raspberry Pi, ClockworkPi
 

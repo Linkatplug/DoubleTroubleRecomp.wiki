@@ -114,7 +114,7 @@ Double click **`DoubleTroubleLauncher.exe`**, at the root of the extracted folde
 The same launcher exists **on Linux**: the AppImage opens it ([section 6](#6-linux-pc)). Everything below applies
 to both systems; differences are mentioned along the way.
 
-The **launcher's version** shows in its title bar (`launcher v0.3.0`), and the built game's version next
+The **launcher's version** shows in its title bar (`launcher v0.3.1`), and the built game's version next
 to "Game built". The game also shows its own in its window title.
 
 The launcher speaks 5 languages: French, English, German, Spanish and Polish. The language is chosen at
@@ -277,8 +277,9 @@ change these settings (F12). It is fully playable with the controller ([section 
 trackpad stays a mouse. To **name a saved game**, **Steam + X** opens Steam's keyboard: the game has no
 on-screen keyboard.
 
-> 🧪 The Steam Deck is supported, but **not yet tried on a real Deck**: settings and controller were checked
-> on a PC. Feedback welcome ([section 16](#16-troubleshooting)).
+> ✅ **Tried on a real Steam Deck**: build in about a minute, launcher, controller, touch screen, full screen
+> and filters. The HD pack hasn't been tried there yet. With a finger, a touch counts as a click: sliding your
+> finger on the screen makes Bud walk. Feedback welcome ([section 16](#16-troubleshooting)).
 
 ## 8. ARM Linux: Raspberry Pi, ClockworkPi
 
