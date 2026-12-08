@@ -574,8 +574,3 @@ Anomalies dans les données :
 - `fw` et `sp` sont maintenant décrits ; le comportement de `sp` a été relu dans `0x17B80`, celui de `fw` dans `0x14798`.
 
 Fichiers de travail produits localement dans `extracted\pe\` (non publiés) : `TUCKER_flat.exe`, `dis.txt` (désassemblage complet), `callgraph.txt`, `procs.txt`, `strings.txt`, `decompile\*.c` (sortie Ghidra via REA), `rea_evidence.json` (preuves REA), `outils\` (le2pe.py, dis.py, show.py, pseudo.py).
-
----
-
-*Page générée depuis [docs/ANALYSE.md](https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/src/branch/main/docs/ANALYSE.md).*
-

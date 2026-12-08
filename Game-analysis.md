@@ -784,8 +784,3 @@ Anomalies in the data:
 Working files produced locally in `extracted\pe\` (not published): `TUCKER_flat.exe`, `dis.txt` (full
 disassembly), `callgraph.txt`, `procs.txt`, `strings.txt`, `decompile\*.c` (Ghidra output via REA),
 `rea_evidence.json` (REA evidence), `outils\` (le2pe.py, dis.py, show.py, pseudo.py).
-
----
-
-*Page générée depuis [docs/ANALYSE.en.md](https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/src/branch/main/docs/ANALYSE.en.md).*
-

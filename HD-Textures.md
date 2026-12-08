@@ -498,8 +498,3 @@ Upscaled images are **derived from the game's backgrounds**, which remain their 
 That's why the project distributes no images and everything is made from **your** copy. Keep your
 packs to yourself; to help someone else, share **the method** instead (tool, model, settings): anyone
 can redo it in a few minutes with their own copy.
-
----
-
-*Page générée depuis [docs/TEXTURES.en.md](https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/src/branch/main/docs/TEXTURES.en.md).*
-

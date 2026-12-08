@@ -207,7 +207,7 @@ sans toucher au reste du code.
 
 ## 7. Les versions du jeu
 
-> 💿 **Pour jouer aujourd'hui** : la version française en image ISO, celle de [cette fiche Abandonware France](https://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=662&fic=liens) (partie « version ISO »). C'est la version de référence du tableau ci-dessous.
+> 💿 **Pour jouer aujourd'hui** : la version française en image ISO (le jeu n'est plus vendu ; on le trouve sur les sites d'abandonware). C'est la version de référence du tableau ci-dessous.
 
 Relevé du 2026-12-05 sur les versions disponibles :
 
@@ -273,8 +273,3 @@ Tout cela est détaillé, avec les adresses, dans [ANALYSE.md](Analyse-du-jeu).
 - Les **sprites HD** : la capture est faite et vérifiée au pixel ; le rendu est en cours.
 
 Une question, une découverte ? Ouvrez un ticket sur le dépôt.
-
----
-
-*Page générée depuis [docs/TECHNIQUE.md](https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/src/branch/main/docs/TECHNIQUE.md).*
-

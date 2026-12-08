@@ -15,6 +15,7 @@ an HD background pack and mods. Windows, Linux, Steam Deck and Raspberry Pi.*
 
 - **[Guide complet](Guide)** : télécharger, launcher Windows, Linux, Steam Deck, Raspberry Pi, manette,
   filtres, pack HD, mods, sauvegardes, dépannage.
+- **[Avec RecompLauncher](RecompLauncher)** : installer et jouer depuis RecompLauncher, réglages, manette, pack HD.
 - [Réglages](Reglages) : `settings.ini`, menu F12, options de ligne de commande.
 - **[Textures HD](Textures-HD)** : installer Upscayl, exporter les décors, les agrandir, les retoucher.
 - [Mods et pack HD](Mods) : format des mods et des décors HD.
@@ -25,6 +26,7 @@ an HD background pack and mods. Windows, Linux, Steam Deck and Raspberry Pi.*
 
 - **[Complete guide](Guide-EN)**: download, Windows launcher, Linux, Steam Deck, Raspberry Pi, gamepad,
   filters, HD pack, mods, saved games, troubleshooting.
+- **[With RecompLauncher](RecompLauncher-EN)**: install and play from RecompLauncher, settings, controller, HD pack.
 - **[HD textures](HD-Textures)**: install Upscayl, export the backgrounds, upscale them, retouch them.
 - [Settings](Settings): `settings.ini`, F12 menu, command-line options.
 - [Mods and HD pack](Modding): mod format and HD backgrounds.
@@ -40,14 +42,13 @@ an HD background pack and mods. Windows, Linux, Steam Deck and Raspberry Pi.*
 ## En bref / In short
 
 **Rien à installer / nothing to install** : [versions publiées / releases](https://github.com/Linkatplug/DoubleTroubleRecomp/releases),
-version de test `v0.2.0-test` (Windows, Linux, Steam Deck, Raspberry Pi).
+version `v0.3.0` (Windows, Linux, Steam Deck, Raspberry Pi), aussi dans RecompLauncher / also in RecompLauncher.
 
 1. **Windows** : décompresser / extract `DoubleTroubleRecomp-<version>.zip`, ouvrir / open `DoubleTroubleLauncher.exe`.
    **Linux, Steam Deck, Pi** : rendre exécutable / make executable `…-x86_64.AppImage` (ou / or `…-aarch64.AppImage`), l'ouvrir / open it.
 2. Choisir le dossier `TUCKER` du jeu / pick the game's `TUCKER` folder.
 3. **Générer et compiler** / **Generate and build** (≈ 1 min, une fois / once), puis / then **JOUER** / **PLAY**.
 
-La version stable / the stable version `v0.1.0` (Windows) demande encore / still needs Build Tools 2022, Python 3.12 et / and capstone.
 
 <p align="center"><img src="https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/raw/branch/main/docs/images/launcher-fr-3-accueil.jpg" alt="Launcher" width="800"></p>
 

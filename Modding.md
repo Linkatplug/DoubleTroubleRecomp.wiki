@@ -215,8 +215,3 @@ backgrounds. Setting: "Barre d'actions HD" (HD action bar) in F12 (`hd_panel`).
   if `hd_pack=0`.
 - A mod has HD sprites if it contains `hd/SHEETS/*.png` or `hd/SPRITES/*.png`.
 - Options for a single session: `--mods FOLDER`, `--sans-mods`, `--sans-hd`.
-
----
-
-*Page générée depuis [docs/MODS.en.md](https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/src/branch/main/docs/MODS.en.md).*
-

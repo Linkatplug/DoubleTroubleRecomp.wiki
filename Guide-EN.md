@@ -54,7 +54,7 @@ Internet.
 
 ## 2. Prepare the original game
 
-> 💿 **Supported version for now: the French CD, as an ISO image**, the one on [this Abandonware France page](https://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=662&fic=liens) ("ISO version" section, everything is explained there). How to check: `TUCKER\TUCKER.EXE` is **284,677 bytes**. The English, German, Spanish and Polish versions are recognized and build, but are still in testing (the Spanish one has no voices: its lines stay on screen long enough to read them) ([details](Technical#7-game-versions)). The English (US), German, Spanish and Polish versions are on [this MyAbandonware page](https://www.myabandonware.com/game/bud-tucker-in-double-trouble-bov#downloads). **An archive (`.zip`, `.rar`, `.7z`) does not work as is: extract it first** (right click → *Extract all*, or 7-Zip).
+> 💿 **You need your own copy of the game.** Recognized versions: **English (US)**, French, German, Spanish and Polish. The game is no longer sold; it can be found on abandonware sites. **With our launcher, an archive (`.zip`, `.rar`, `.7z`) does not work as is: extract it first** (right click → *Extract all*, or 7-Zip). RecompLauncher takes the CD's `.iso` image or `.zip` directly.
 
 The project needs the **`TUCKER` folder**, the one containing **`TUCKER.EXE`** and **`INTRO.EXE`**, with the
 other CD files (pictures, sounds, videos). You can also give the folder that contains it.
@@ -114,7 +114,7 @@ Double click **`DoubleTroubleLauncher.exe`**, at the root of the extracted folde
 The same launcher exists **on Linux**: the AppImage opens it ([section 6](#6-linux-pc)). Everything below applies
 to both systems; differences are mentioned along the way.
 
-The **launcher's version** shows in its title bar (`launcher v0.2.0`), and the built game's version next
+The **launcher's version** shows in its title bar (`launcher v0.3.0`), and the built game's version next
 to "Game built". The game also shows its own in its window title.
 
 The launcher speaks 5 languages: French, English, German, Spanish and Polish. The language is chosen at
@@ -309,7 +309,7 @@ archive).
 | **F11** or **Alt+Enter** | full screen / window |
 | **F10** | HD pack on / off, with a fade (to compare with the original picture); a bubble confirms |
 | **F2** | subtitles shown / hidden, in the English, German, Spanish and Polish versions (the French one always shows them); a bubble confirms. The state at startup is set in F12, Game tab, "Subtitles (F2)": *Auto* shows them when the game has no voices (Spanish version) |
-| **Space** (held) | shows the room's clickable areas: exits in cyan, objects in green, characters in pink, the rest in yellow (can be turned off: launcher or F12) |
+| **Space** (held) | shows the room's clickable areas: exits in cyan, objects in green, characters in pink, the rest in yellow (can be turned off: launcher or F12); also skips the current line (**Esc**: the whole cutscene) |
 | Mouse | as in the original game: verbs at the bottom, click to act |
 
 **Controller** (Xbox, PlayStation, Nintendo, Steam Deck, plugged in at any time). The game is fully playable
@@ -318,14 +318,17 @@ with a controller:
 | Button (Xbox / Deck) | In game | In the F12 menu |
 |---|---|---|
 | Left stick | cursor, faster or slower depending on the tilt | choose, adjust |
-| D-pad, right stick | slow cursor, for aiming | D-pad: choose, adjust |
+| Right stick | slow cursor, for aiming | — |
 | **A** | left click (act) | confirm |
 | **B** | right click (next verb) | back |
 | **Y** (held) | **verb wheel**: aim at a verb with the stick, release Y to pick it (B cancels) | — |
-| **X** (held) | clickable areas (like Space) | delete a saved game |
+| **X** or **LT** (held) | like Space: clickable areas, line skipped | X: delete a saved game |
 | **LB** / **RB** | cursor on the inventory slots and its arrows | previous / next tab |
 | **Start** (☰) | F12 menu | close the menu |
 | **Select** (⧉) | Esc; **held: button help card** | — |
+| D-pad up | full screen or window (F11) | choose, adjust |
+| D-pad down | subtitles (F2, EN, DE, ES, PL versions) | choose, adjust |
+| D-pad right | HD pack on or off (F10) | adjust |
 
 The help card also shows for 5 seconds when the first controller is plugged in. Button names follow the
 controller: Cross, Circle, Square, Triangle, L1, R1 on PlayStation; A, B, X, Y, L, R, +, − on Nintendo.
@@ -686,8 +689,3 @@ Then, in the launcher: **Setup → Generate and build**.
   *Settings → Apps*.
 - **Linux**: delete the AppImage, then `~/.local/share/DoubleTroubleRecomp` (built game, saved games, mods)
   and `~/.config/DoubleTroubleRecomp` (settings).
-
----
-
-*Page générée depuis [docs/GUIDE.en.md](https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/src/branch/main/docs/GUIDE.en.md).*
-

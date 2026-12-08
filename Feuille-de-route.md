@@ -170,25 +170,29 @@ Le joueur déposerait son ISO ou son dossier du CD, une étape de préparation t
 une fois, puis Jouer ; en plus : sauvegardes dans le cloud et avant chaque mise à jour, mode Big
 Picture à la manette, mises à jour en un clic. Notre launcher reste pour qui ne l'utilise pas.
 
-- [ ] Vérifier qu'une recomp DOS est acceptée dans leur catalogue (Discord ou issue « Request a
-      Recomp ») : il présente surtout des jeux console
+- [x] Vérifier qu'une recomp DOS est acceptée dans leur catalogue : oui, origine « PC » (545 jeux, dont des
+      recomps DOS) ; étude complète dans [RECOMPLAUNCHER.md](https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/src/branch/main/docs/RECOMPLAUNCHER.md)
 - [x] **Compilation autonome** (prérequis de tout le reste) : traducteur en Rust (`dtr-recomp`) et zig
       livrés, l'étape de préparation tourne sans MSVC, Python ni capstone chez le joueur ; notre launcher
       Windows s'en sert
 - [x] Rien du jeu dans les releases : le code traduit est généré chez le joueur
-- [ ] Tout écrire dans `{data}` : lire `RECOMPLAUNCHER_DATA` et y mettre `settings.ini`, sauvegardes,
-      compilation, mods ; plus rien dans `%APPDATA%` ou `~/.config` quand elle est définie
-- [ ] Lire l'ISO sans la monter (lecteur ISO 9660 dans l'étape de préparation) : leur Flatpak ne
-      peut rien monter
+- [x] Tout écrire dans `{data}` ou `{install}` : `RECOMPLAUNCHER_DATA` pour `settings.ini`, parties, rapports,
+      sauvegardes, copie du CD, journal ; le jeu compilé et les mods restent dans le dossier du jeu
+      (branche `recomplauncher`)
+- [x] Lire l'ISO sans la monter (lecteur ISO 9660 dans l'étape de préparation) : leur Flatpak ne
+      peut rien monter ; les zip du CD (EN, ES, DE) aussi
 - [ ] Releases sans installateur, construites par GitHub Actions sur le miroir GitHub (fait :
       `DoubleTroubleRecomp-vX.Y.Z.zip` pour Windows, `…-Linux-x64.tar.xz`, `…-Linux-arm64.tar.xz` et les
-      AppImage `x86_64` et `aarch64`, qui tournent décompressés) ; reste `recomplauncher.json` à la racine
-- [ ] `recomplauncher.json` : entrée `game` (ISO ou dossier, contrôle `TUCKER.EXE`, empreintes `dumps`
-      des versions connues pour le badge « copie vérifiée »), `prepare` (traduction et compilation),
-      `start`, `saves: ["{data}/saves"]`, réglages du jeu (`config` / `settings`)
+      AppImage `x86_64` et `aarch64`, qui tournent décompressés ; leurs noms conviennent à RecompLauncher) ;
+      `recomplauncher.json` à la racine prêt (branche `recomplauncher`), reste une release qui le contienne
+- [x] `recomplauncher.json` : entrée `game` (ISO, zip ou dossier), `prepare` (copie, traduction et
+      compilation), `start`, sauvegardes, réglages du jeu (`config` / `settings`), boutons (branche
+      `recomplauncher`)
+- [ ] Empreintes `dumps` pour le badge « copie vérifiée » : seulement si Redump a le jeu
+- [ ] Essai dans RecompLauncher lui-même (outils développeur réservés aux développeurs vérifiés)
 - [ ] `RECOMPLAUNCHER_MODE=bigpicture` : plein écran et menus à la manette ; `RECOMPLAUNCHER_PAD` :
       icônes Xbox ou PlayStation (même travail que le Steam Deck)
-- [ ] Jamais de mise à jour automatique quand `RECOMPLAUNCHER=1`
+- [x] Jamais de mise à jour automatique quand `RECOMPLAUNCHER=1`
 
 Ordre : moteur stable en FR → Linux → compilation autonome → releases automatiques → `recomplauncher.json`.
 
@@ -201,8 +205,3 @@ Ordre : moteur stable en FR → Linux → compilation autonome → releases auto
 3. Musique en haute qualité
 4. ~~Installation à partir du CD de l'utilisateur, sans fichiers du jeu dans le dépôt~~ (fait)
 5. README avec une galerie avant/après
-
----
-
-*Page générée depuis [docs/ROADMAP.md](https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/src/branch/main/docs/ROADMAP.md).*
-

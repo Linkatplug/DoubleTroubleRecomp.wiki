@@ -57,7 +57,7 @@ geht über das Internet.
 
 ## 2. Das Originalspiel vorbereiten
 
-> 💿 **Derzeit unterstützte Version: die französische CD als ISO-Abbild**, die auf [dieser Abandonware-France-Seite](https://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=662&fic=liens) (Abschnitt „Version ISO“, dort ist alles erklärt). So prüfen Sie es: `TUCKER\TUCKER.EXE` ist **284 677 Bytes** groß. Die englische, deutsche, spanische und polnische Version werden erkannt und kompiliert, sind aber noch im Test (die spanische hat keine Sprachausgabe: Ihre Sätze bleiben lange genug zum Lesen stehen) ([Details](Technical#7-game-versions)). Die englische (US), deutsche, spanische und polnische Version gibt es auf [dieser MyAbandonware-Seite](https://www.myabandonware.com/game/bud-tucker-in-double-trouble-bov#downloads). **Ein Archiv (`.zip`, `.rar`, `.7z`) funktioniert nicht direkt: Entpacken Sie es zuerst** (Rechtsklick → *Alle extrahieren* oder 7-Zip).
+> 💿 **Sie brauchen Ihre eigene Kopie des Spiels.** Erkannte Versionen: **Englisch (US)**, Französisch, Deutsch, Spanisch und Polnisch. Das Spiel wird nicht mehr verkauft; man findet es auf Abandonware-Seiten. **Mit unserem Launcher funktioniert ein Archiv (`.zip`, `.rar`, `.7z`) nicht direkt: Entpacken Sie es zuerst** (Rechtsklick → *Alle extrahieren* oder 7-Zip). RecompLauncher nimmt das `.iso`-Abbild oder das `.zip` der CD direkt an.
 
 Das Projekt braucht den **Ordner `TUCKER`**, der **`TUCKER.EXE`** und **`INTRO.EXE`** enthält, mit den übrigen
 Dateien der CD (Bilder, Töne, Videos). Sie können auch den Ordner angeben, der ihn enthält.
@@ -118,7 +118,7 @@ zeigt vielleicht „Der Computer wurde durch Windows geschützt“: Die Datei is
 Derselbe Launcher existiert **unter Linux**: Das AppImage öffnet ihn ([Abschnitt 6](#6-linux-pc)). Alles Folgende
 gilt für beide Systeme; Unterschiede werden unterwegs genannt.
 
-Die **Version des Launchers** steht in seiner Titelleiste (`launcher v0.2.0`), die des kompilierten Spiels
+Die **Version des Launchers** steht in seiner Titelleiste (`launcher v0.3.0`), die des kompilierten Spiels
 neben „Spiel kompiliert“. Das Spiel zeigt seine eigene im Titel seines Fensters.
 
 Der Launcher spricht 5 Sprachen: Französisch, Englisch, Deutsch, Spanisch und Polnisch. Die Sprache wählen Sie
@@ -320,7 +320,7 @@ Wie auf einem Linux-PC ([Abschnitt 6](#6-linux-pc)), mit dem AppImage **`aarch64
 | **F11** oder **Alt+Eingabe** | Vollbild / Fenster |
 | **F10** | HD-Paket ein/aus, mit Überblendung (zum Vergleich mit dem Originalbild); eine Blase bestätigt es |
 | **F2** | Untertitel ein/aus, in der englischen, deutschen, spanischen und polnischen Version (die französische zeigt sie immer); eine Blase bestätigt es. Der Zustand beim Start wird in F12, Registerkarte Spiel, „Untertitel (F2)“ eingestellt: *Auto* zeigt sie, wenn das Spiel keine Sprachausgabe hat (spanische Version) |
-| **Leertaste** (gedrückt halten) | zeigt die klickbaren Bereiche des Raums: Ausgänge in Cyan, Objekte in Grün, Figuren in Rosa, der Rest in Gelb (abschaltbar: Launcher oder F12) |
+| **Leertaste** (gedrückt halten) | zeigt die klickbaren Bereiche des Raums: Ausgänge in Cyan, Objekte in Grün, Figuren in Rosa, der Rest in Gelb (abschaltbar: Launcher oder F12); überspringt auch die laufende Zeile (**Esc**: die ganze Zwischensequenz) |
 | Maus | wie im Originalspiel: Verben unten, Klick zum Handeln |
 
 **Controller** (Xbox, PlayStation, Nintendo, Steam Deck, jederzeit anschließbar). Das Spiel ist komplett mit
@@ -329,14 +329,17 @@ dem Controller spielbar:
 | Taste (Xbox / Deck) | Im Spiel | Im F12-Menü |
 |---|---|---|
 | Linker Stick | Cursor, je nach Neigung schneller oder langsamer | wählen, einstellen |
-| Steuerkreuz, rechter Stick | langsamer Cursor zum Zielen | Steuerkreuz: wählen, einstellen |
+| Rechter Stick | langsamer Cursor zum Zielen | — |
 | **A** | Linksklick (handeln) | bestätigen |
 | **B** | Rechtsklick (nächstes Verb) | zurück |
 | **Y** (gehalten) | **Verbrad**: mit dem Stick ein Verb anpeilen, Y loslassen zum Wählen (B bricht ab) | — |
-| **X** (gehalten) | anklickbare Bereiche (wie Leertaste) | Spielstand löschen |
+| **X** oder **LT** (gehalten) | wie Leertaste: anklickbare Bereiche, Zeile übersprungen | X: Spielstand löschen |
 | **LB** / **RB** | Cursor auf die Inventarfelder und seine Pfeile | vorheriger / nächster Reiter |
 | **Start** (☰) | F12-Menü | Menü schließen |
 | **Select** (⧉) | Esc; **gehalten: Hilfekarte der Tasten** | — |
+| Steuerkreuz oben | Vollbild oder Fenster (F11) | wählen, einstellen |
+| Steuerkreuz unten | Untertitel (F2, Versionen EN, DE, ES, PL) | wählen, einstellen |
+| Steuerkreuz rechts | HD-Paket an oder aus (F10) | einstellen |
 
 Die Hilfekarte erscheint auch 5 Sekunden lang, wenn der erste Controller angeschlossen wird. Die Tastennamen
 folgen dem Controller: Kreuz, Kreis, Quadrat, Dreieck, L1, R1 bei PlayStation; A, B, X, Y, L, R, +, − bei
@@ -704,8 +707,3 @@ Dann im Launcher: **Einrichten → Erzeugen und kompilieren**.
   *Einstellungen → Apps*.
 - **Linux**: Löschen Sie das AppImage, dann `~/.local/share/DoubleTroubleRecomp` (kompiliertes Spiel,
   Spielstände, Mods) und `~/.config/DoubleTroubleRecomp` (Einstellungen).
-
----
-
-*Page générée depuis [docs/GUIDE.de.md](https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/src/branch/main/docs/GUIDE.de.md).*
-

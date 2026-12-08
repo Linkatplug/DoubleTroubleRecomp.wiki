@@ -56,7 +56,7 @@ compilador (zig). La traducción se hace **a partir de tu copia**: nada del jueg
 
 ## 2. Preparar el juego original
 
-> 💿 **Versión compatible por ahora: el CD francés, como imagen ISO**, la de [esta página de Abandonware France](https://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=662&fic=liens) (sección «Version ISO», allí se explica todo). Cómo comprobarlo: `TUCKER\TUCKER.EXE` ocupa **284 677 bytes**. Las versiones inglesa, alemana, española y polaca se reconocen y se compilan, pero siguen en pruebas (la española no tiene voces: sus frases se quedan en pantalla el tiempo de leerlas) ([detalles](Technical#7-game-versions)). Las versiones inglesa (US), alemana, española y polaca están en [esta página de MyAbandonware](https://www.myabandonware.com/game/bud-tucker-in-double-trouble-bov#downloads). **Un archivo comprimido (`.zip`, `.rar`, `.7z`) no funciona tal cual: descomprímelo primero** (clic derecho → *Extraer todo*, o 7-Zip).
+> 💿 **Necesitas tu propia copia del juego.** Versiones reconocidas: **inglesa (US)**, francesa, alemana, española y polaca. El juego ya no se vende; se encuentra en los sitios de abandonware. **Con nuestro launcher, un archivo comprimido (`.zip`, `.rar`, `.7z`) no funciona tal cual: descomprímelo primero** (clic derecho → *Extraer todo*, o 7-Zip). RecompLauncher acepta directamente la imagen `.iso` o el `.zip` del CD.
 
 El proyecto necesita la **carpeta `TUCKER`**, la que contiene **`TUCKER.EXE`** e **`INTRO.EXE`**, con los demás
 archivos del CD (imágenes, sonidos, vídeos). También puedes indicar la carpeta que la contiene.
@@ -115,7 +115,7 @@ mostrar «Windows protegió su PC»: el archivo no está firmado. Haz clic en **
 El mismo launcher existe **en Linux**: la AppImage lo abre ([sección 6](#6-linux-pc)). Todo lo que sigue vale para
 los dos sistemas; las diferencias se indican por el camino.
 
-La **versión del launcher** aparece en su barra de título (`launcher v0.2.0`), y la del juego compilado junto a
+La **versión del launcher** aparece en su barra de título (`launcher v0.3.0`), y la del juego compilado junto a
 «Juego compilado». El juego también muestra la suya en el título de su ventana.
 
 El launcher habla 5 idiomas: francés, inglés, alemán, español y polaco. El idioma se elige arriba a la derecha,
@@ -310,7 +310,7 @@ Como en un PC Linux ([sección 6](#6-linux-pc)), con la AppImage **`aarch64`** (
 | **F11** o **Alt+Intro** | pantalla completa / ventana |
 | **F10** | pack HD sí/no, con un fundido (para comparar con la imagen original); una burbuja lo confirma |
 | **F2** | subtítulos visibles / ocultos, en las versiones inglesa, alemana, española y polaca (la francesa siempre los muestra); una burbuja lo confirma. El estado al arrancar se ajusta en F12, pestaña Juego, «Subtítulos (F2)»: *Auto* los muestra cuando el juego no tiene voces (versión española) |
-| **Espacio** (mantenido) | muestra las zonas clicables de la sala: salidas en cian, objetos en verde, personajes en rosa, el resto en amarillo (se puede desactivar: launcher o F12) |
+| **Espacio** (mantenido) | muestra las zonas clicables de la sala: salidas en cian, objetos en verde, personajes en rosa, el resto en amarillo (se puede desactivar: launcher o F12); también salta la frase en curso (**Esc**: toda la cinemática) |
 | Ratón | como en el juego original: verbos abajo, clic para actuar |
 
 **Mando** (Xbox, PlayStation, Nintendo, Steam Deck, se conecta en cualquier momento). El juego se juega por
@@ -319,14 +319,17 @@ completo con el mando:
 | Botón (Xbox / Deck) | En el juego | En el menú F12 |
 |---|---|---|
 | Stick izquierdo | cursor, más o menos rápido según la inclinación | elegir, ajustar |
-| Cruceta, stick derecho | cursor lento, para apuntar | cruceta: elegir, ajustar |
+| Stick derecho | cursor lento, para apuntar | — |
 | **A** | clic izquierdo (actuar) | confirmar |
 | **B** | clic derecho (verbo siguiente) | volver |
 | **Y** (mantenido) | **rueda de verbos**: apunta a un verbo con el stick, suelta Y para elegirlo (B cancela) | — |
-| **X** (mantenido) | zonas clicables (como Espacio) | eliminar una partida |
+| **X** o **LT** (mantenidos) | como Espacio: zonas clicables, frase saltada | X: eliminar una partida |
 | **LB** / **RB** | cursor en las casillas del inventario y sus flechas | pestaña anterior / siguiente |
 | **Start** (☰) | menú F12 | cerrar el menú |
 | **Select** (⧉) | Esc; **mantenido: tarjeta de ayuda de los botones** | — |
+| Cruceta arriba | pantalla completa o ventana (F11) | elegir, ajustar |
+| Cruceta abajo | subtítulos (F2, versiones EN, DE, ES, PL) | elegir, ajustar |
+| Cruceta derecha | pack HD activado o no (F10) | ajustar |
 
 La tarjeta de ayuda también aparece 5 segundos al conectar el primer mando. Los nombres de los botones siguen al
 mando: Cruz, Círculo, Cuadrado, Triángulo, L1, R1 en PlayStation; A, B, X, Y, L, R, +, − en Nintendo. La versión
@@ -688,8 +691,3 @@ Luego, en el launcher: **Configurar → Generar y compilar**.
   *Configuración → Aplicaciones*.
 - **Linux**: borra la AppImage, luego `~/.local/share/DoubleTroubleRecomp` (juego compilado, partidas, mods) y
   `~/.config/DoubleTroubleRecomp` (ajustes).
-
----
-
-*Page générée depuis [docs/GUIDE.es.md](https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/src/branch/main/docs/GUIDE.es.md).*
-

@@ -164,26 +164,29 @@ The player would drop their ISO or CD folder, a one-time prepare step would tran
 then Play; on top of that: cloud saves and backups before every update, Big Picture mode with a
 controller, one-click updates. Our own launcher stays for those who don't use it.
 
-- [ ] Check that a DOS recomp is accepted in their catalog (Discord or a "Request a Recomp" issue):
-      it mostly lists console games
+- [x] Check that a DOS recomp is accepted in their catalog: yes, under the "PC" origin (545 games,
+      DOS recomps among them); full study in [RECOMPLAUNCHER.md](https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/src/branch/main/docs/RECOMPLAUNCHER.md) (French)
 - [x] **Self-contained build** (prerequisite for everything else): translator in Rust (`dtr-recomp`) and
       zig shipped, the prepare step runs without MSVC, Python or capstone on the player's machine; our
       launcher uses them
 - [x] Nothing from the game in releases: the translated code is generated on the
       player's PC
-- [ ] Write everything to `{data}`: read `RECOMPLAUNCHER_DATA` and keep `settings.ini`, saves, build
-      and mods there; nothing in `%APPDATA%` or `~/.config` when it is set
-- [ ] Read the ISO without mounting it (ISO 9660 reader in the prepare step): their Flatpak cannot
-      mount anything
+- [x] Write everything to `{data}` or `{install}`: `RECOMPLAUNCHER_DATA` for `settings.ini`, saved games,
+      bug reports, saves, the CD copy and the log; the compiled game and mods stay in the game's folder
+      (`recomplauncher` branch)
+- [x] Read the ISO without mounting it (ISO 9660 reader in the prepare step): their Flatpak cannot
+      mount anything; the CD zips (EN, ES, DE) too
 - [ ] Releases without an installer, built by GitHub Actions on the GitHub mirror (done:
       `DoubleTroubleRecomp-vX.Y.Z.zip` for Windows, `…-Linux-x64.tar.xz`, `…-Linux-arm64.tar.xz` and the
-      `x86_64` and `aarch64` AppImages, which run unpacked); `recomplauncher.json` at the top still to do
-- [ ] `recomplauncher.json`: `game` input (ISO or folder, `TUCKER.EXE` check, `dumps` hashes of known
-      versions for the "verified copy" badge), `prepare` (translate and compile), `start`,
-      `saves: ["{data}/saves"]`, game settings (`config` / `settings`)
+      `x86_64` and `aarch64` AppImages, which run unpacked; their names suit RecompLauncher);
+      `recomplauncher.json` at the top ready (`recomplauncher` branch), a release with it still to do
+- [x] `recomplauncher.json`: `game` input (ISO, zip or folder), `prepare` (copy, translate and compile),
+      `start`, saves, game settings (`config` / `settings`), buttons (`recomplauncher` branch)
+- [ ] `dumps` hashes for the "verified copy" badge: only if Redump has the game
+- [ ] Try it in RecompLauncher itself (developer tools are for verified developers only)
 - [ ] `RECOMPLAUNCHER_MODE=bigpicture`: fullscreen and controller menus; `RECOMPLAUNCHER_PAD`: Xbox or
       PlayStation glyphs (same work as the Steam Deck)
-- [ ] Never self-update when `RECOMPLAUNCHER=1`
+- [x] Never self-update when `RECOMPLAUNCHER=1`
 
 Order: engine stable in French → Linux → self-contained build → automatic releases → `recomplauncher.json`.
 
@@ -196,8 +199,3 @@ Order: engine stable in French → Linux → self-contained build → automatic 
 3. High-quality music
 4. ~~Install from the user's CD, no game files in the repository~~ (done)
 5. README with a before/after gallery
-
----
-
-*Page générée depuis [docs/ROADMAP.en.md](https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/src/branch/main/docs/ROADMAP.en.md).*
-

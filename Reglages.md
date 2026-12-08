@@ -11,6 +11,10 @@ Le jeu (`build\tucker.exe`), son menu en jeu (touche **F12**) et le launcher lis
 
 `--config FICHIER` remplace ce chemin. Le dossier est créé au premier enregistrement.
 
+**Sous [RecompLauncher](https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/src/branch/main/docs/RECOMPLAUNCHER.md)**, la variable `RECOMPLAUNCHER_DATA` (le dossier `recompdata` du jeu)
+passe devant : le fichier est `$RECOMPLAUNCHER_DATA/settings.ini`, et les dossiers `parties` et `rapports` vont à
+côté de lui. Sans cette variable, rien ne change.
+
 ## Format
 
 - Texte UTF-8, une clé par ligne : `cle=valeur`.
@@ -73,7 +77,7 @@ crash_report=1
 | `aspect_43` | `0` / `1` | `1` | `1` : image 320×200 étirée en 4:3, comme sur un écran VGA. `0` : pixels carrés (16:10) |
 | `vsync` | `0` / `1` | `0` | Synchronisation verticale |
 | `wide_fill` | `0` / `1` | `1` | Écran large : les bords autour de l'image sont remplis par l'image du jeu floutée et assombrie au lieu de bandes noires (menu F12 : « Bords flous (écran large) ») |
-| `hotspots` | `0` / `1` | `1` | Maintenir Espace montre les zones cliquables du lieu : sorties en cyan, objets en vert, personnages en rose, autres zones en jaune (menu F12 : « Zones cliquables (Espace) »). Le jeu n'utilise pas Espace : à `0`, la touche lui est de nouveau transmise |
+| `hotspots` | `0` / `1` | `1` | Maintenir Espace montre les zones cliquables du lieu : sorties en cyan, objets en vert, personnages en rose, autres zones en jaune (menu F12 : « Zones cliquables (Espace) »). Espace va aussi au jeu, qui s'en sert pour passer la réplique en cours ; à `0`, elle ne sert plus qu'à ça |
 | `hd_pack` | `0` / `1` | `1` | Pack HD fourni par les mods (voir [MODS.md](Mods)) : interrupteur général des trois clés suivantes. Sans effet si aucun mod ne fournit d'images HD, et avec le filtre `crt` |
 | `hd_decors` | `0` / `1` | `1` | Décors HD du pack |
 | `hd_sprites` | `0` / `1` | `1` | Personnages, objets et curseur HD du pack (sprites) |
@@ -237,8 +241,3 @@ build_zig.bat nogen [VER]      compile le C déjà généré (build\gen_tucker e
 
 `DTR_ZIG` et `DTR_RECOMP` remplacent le compilateur et le traducteur trouvés dans le projet. Détails :
 [guide, section 14](Guide#14-compiler-depuis-les-sources).
-
----
-
-*Page générée depuis [docs/SETTINGS.md](https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/src/branch/main/docs/SETTINGS.md).*
-

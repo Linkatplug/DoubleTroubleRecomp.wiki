@@ -133,8 +133,3 @@ python tools/hd_export.py ..\extracted\iso\TUCKER mods\hd_upscayl\hd --sans-deco
 - Pack HD on/off : clé `[display] hd_pack`, également réglable en jeu (F10, ou F12). Sous-réglages : `hd_decors` (décors HD), `hd_sprites` (personnages et objets HD) et `hd_panel` (barre d'actions HD), sans effet si `hd_pack=0`.
 - Un mod a des sprites HD s'il contient `hd/SHEETS/*.png` ou `hd/SPRITES/*.png`.
 - Options pour une seule session : `--mods DOSSIER`, `--sans-mods`, `--sans-hd`.
-
----
-
-*Page générée depuis [docs/MODS.md](https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/src/branch/main/docs/MODS.md).*
-

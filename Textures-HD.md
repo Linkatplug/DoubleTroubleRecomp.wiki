@@ -503,8 +503,3 @@ Les images agrandies sont **dérivées des décors du jeu**, qui restent la prop
 C'est pour ça que le projet ne distribue aucune image et que tout est fabriqué à partir de **votre**
 copie. Gardez vos packs pour vous ; pour en faire profiter quelqu'un, partagez plutôt **la méthode**
 (outil, modèle, réglages) : chacun le refera en quelques minutes avec sa propre copie.
-
----
-
-*Page générée depuis [docs/TEXTURES.md](https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/src/branch/main/docs/TEXTURES.md).*
-

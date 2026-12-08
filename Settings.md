@@ -17,6 +17,10 @@ same file**.
 
 `--config FILE` replaces this path. The folder is created on the first save.
 
+**Under [RecompLauncher](https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/src/branch/main/docs/RECOMPLAUNCHER.md)** (French), the `RECOMPLAUNCHER_DATA` variable (the game's
+`recompdata` folder) comes first: the file is `$RECOMPLAUNCHER_DATA/settings.ini`, and the `parties` (saved
+games) and `rapports` (bug reports) folders go next to it. Without this variable, nothing changes.
+
 ## Format
 
 - UTF-8 text, one key per line: `key=value`.
@@ -85,7 +89,7 @@ crash_report=1
 | `hd_sprites` | `0` / `1` | `1` | The pack's HD characters, objects and cursor (sprites) |
 | `hd_panel` | `0` / `1` | `1` | The game's action bar and options panel in HD (the pack's `PANEL1`, `PANEL2`) |
 | `wide_fill` | `0` / `1` | `1` | Wide screen: the edges around the picture are filled with the game picture, blurred and darkened, instead of black bars (F12 menu: "Blurred edges (widescreen)") |
-| `hotspots` | `0` / `1` | `1` | Holding Space shows the room's clickable areas: exits in cyan, objects in green, characters in pink, other areas in yellow (F12 menu: "Clickable areas (Space)"). The game doesn't use Space: at `0`, the key is passed to it again |
+| `hotspots` | `0` / `1` | `1` | Holding Space shows the room's clickable areas: exits in cyan, objects in green, characters in pink, other areas in yellow (F12 menu: "Clickable areas (Space)"). Space also goes to the game, which uses it to skip the current line; at `0`, that's all it does |
 
 Filters:
 
@@ -258,8 +262,3 @@ build_zig.bat nogen [VER]      compiles the C already generated (build\gen_tucke
 
 `DTR_ZIG` and `DTR_RECOMP` replace the compiler and the translator found in the project. Details:
 [guide, section 14](Guide-EN#14-build-from-source).
-
----
-
-*Page générée depuis [docs/SETTINGS.en.md](https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/src/branch/main/docs/SETTINGS.en.md).*
-

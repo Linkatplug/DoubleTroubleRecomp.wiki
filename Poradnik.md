@@ -56,7 +56,7 @@ zawiera kompilator (zig). Tłumaczenie odbywa się **z twojej kopii**: nic z gry
 
 ## 2. Przygotowanie oryginalnej gry
 
-> 💿 **Obecnie obsługiwana wersja: francuskie CD jako obraz ISO**, ta z [tej strony Abandonware France](https://www.abandonware-france.org/ltf_abandon/ltf_jeu.php?id=662&fic=liens) (sekcja „Version ISO”, tam wszystko jest wyjaśnione). Jak sprawdzić: `TUCKER\TUCKER.EXE` ma **284 677 bajtów**. Wersje angielska, niemiecka, hiszpańska i polska są rozpoznawane i kompilowane, ale wciąż w testach (hiszpańska nie ma głosów: jej kwestie zostają na ekranie na czas czytania) ([szczegóły](Technical#7-game-versions)). Wersje angielska (US), niemiecka, hiszpańska i polska są na [tej stronie MyAbandonware](https://www.myabandonware.com/game/bud-tucker-in-double-trouble-bov#downloads). **Archiwum (`.zip`, `.rar`, `.7z`) nie działa bezpośrednio: najpierw je rozpakuj** (prawy przycisk → *Wyodrębnij wszystkie* albo 7-Zip).
+> 💿 **Potrzebna jest własna kopia gry.** Rozpoznawane wersje: **angielska (US)**, francuska, niemiecka, hiszpańska i polska. Gra nie jest już sprzedawana; można ją znaleźć na stronach z abandonware. **W naszym launcherze archiwum (`.zip`, `.rar`, `.7z`) nie działa bezpośrednio: najpierw je rozpakuj** (prawy przycisk → *Wyodrębnij wszystkie* albo 7-Zip). RecompLauncher przyjmuje bezpośrednio obraz `.iso` lub `.zip` płyty.
 
 Projekt potrzebuje **folderu `TUCKER`**, tego, który zawiera **`TUCKER.EXE`** i **`INTRO.EXE`**, razem z innymi
 plikami z płyty (obrazy, dźwięki, filmy). Możesz też podać folder, który go zawiera.
@@ -116,7 +116,7 @@ pokazać „System Windows ochronił ten komputer”: plik nie jest podpisany. K
 Ten sam launcher istnieje **w Linuksie**: otwiera go AppImage ([sekcja 6](#6-linux-pc)). Wszystko poniżej dotyczy
 obu systemów; różnice są podane po drodze.
 
-**Wersja launchera** widnieje na jego pasku tytułu (`launcher v0.2.0`), a wersja skompilowanej gry obok „Gra
+**Wersja launchera** widnieje na jego pasku tytułu (`launcher v0.3.0`), a wersja skompilowanej gry obok „Gra
 skompilowana”. Gra pokazuje swoją w tytule swojego okna.
 
 Launcher mówi w 5 językach: francuskim, angielskim, niemieckim, hiszpańskim i polskim. Język wybiera się w
@@ -307,7 +307,7 @@ Jak na komputerze z Linuksem ([sekcja 6](#6-linux-pc)), z AppImage **`aarch64`**
 | **F11** lub **Alt+Enter** | pełny ekran / okno |
 | **F10** | pakiet HD wł./wył., z przejściem (do porównania z oryginalnym obrazem); potwierdza to dymek |
 | **F2** | napisy wł./wył., w wersjach angielskiej, niemieckiej, hiszpańskiej i polskiej (francuska zawsze je pokazuje); potwierdza to dymek. Stan przy starcie ustawia się w F12, karta Gra, „Napisy (F2)”: *Auto* pokazuje je, gdy gra nie ma głosów (wersja hiszpańska) |
-| **Spacja** (przytrzymana) | pokazuje klikalne obszary pomieszczenia: wyjścia na turkusowo, przedmioty na zielono, postacie na różowo, resztę na żółto (można wyłączyć: launcher lub F12) |
+| **Spacja** (przytrzymana) | pokazuje klikalne obszary pomieszczenia: wyjścia na turkusowo, przedmioty na zielono, postacie na różowo, resztę na żółto (można wyłączyć: launcher lub F12); pomija też bieżącą kwestię (**Esc**: cały przerywnik) |
 | Mysz | jak w oryginalnej grze: czasowniki na dole, kliknięcie, by działać |
 
 **Kontroler** (Xbox, PlayStation, Nintendo, Steam Deck, podłączany w dowolnej chwili). W grę można grać w
@@ -316,14 +316,17 @@ całości kontrolerem:
 | Przycisk (Xbox / Deck) | W grze | W menu F12 |
 |---|---|---|
 | Lewa gałka | kursor, szybciej lub wolniej zależnie od wychylenia | wybór, regulacja |
-| Krzyżak, prawa gałka | wolny kursor do celowania | krzyżak: wybór, regulacja |
+| Prawa gałka | wolny kursor do celowania | — |
 | **A** | lewy klik (działanie) | zatwierdzenie |
 | **B** | prawy klik (następny czasownik) | powrót |
 | **Y** (przytrzymany) | **koło czasowników**: wyceluj gałką w czasownik, puść Y, aby go wybrać (B anuluje) | — |
-| **X** (przytrzymany) | klikalne strefy (jak Spacja) | usunięcie zapisu |
+| **X** lub **LT** (przytrzymane) | jak Spacja: klikalne strefy, pominięta kwestia | X: usunięcie zapisu |
 | **LB** / **RB** | kursor na polach ekwipunku i jego strzałkach | poprzednia / następna karta |
 | **Start** (☰) | menu F12 | zamknięcie menu |
 | **Select** (⧉) | Esc; **przytrzymany: karta pomocy przycisków** | — |
+| Krzyżak w górę | pełny ekran lub okno (F11) | wybór, regulacja |
+| Krzyżak w dół | napisy (F2, wersje EN, DE, ES, PL) | wybór, regulacja |
+| Krzyżak w prawo | pakiet HD włączony lub nie (F10) | regulacja |
 
 Karta pomocy pojawia się też na 5 sekund po podłączeniu pierwszego kontrolera. Nazwy przycisków idą za
 kontrolerem: Krzyżyk, Kółko, Kwadrat, Trójkąt, L1, R1 na PlayStation; A, B, X, Y, L, R, +, − na Nintendo. Wersja
@@ -677,8 +680,3 @@ Potem w launcherze: **Konfiguruj → Wygeneruj i skompiluj**.
   *Ustawienia → Aplikacje*.
 - **Linux**: usuń AppImage, potem `~/.local/share/DoubleTroubleRecomp` (skompilowana gra, zapisy, mody) i
   `~/.config/DoubleTroubleRecomp` (ustawienia).
-
----
-
-*Page générée depuis [docs/GUIDE.pl.md](https://git.linkatplug.be/linkatplug/DoubleTroubleRecomp/src/branch/main/docs/GUIDE.pl.md).*
-
